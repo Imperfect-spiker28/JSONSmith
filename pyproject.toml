@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jsonsmith"
+version = "0.1.0"
+description = "Infer JSON Schema (Draft 2020-12) from sample payloads and validate JSON files in CI."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Anwin CM", email = "Anwincm8@gmail.com" }]
+keywords = ["json", "json-schema", "validation", "cli", "devtools"]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0"]
+
+[project.scripts]
+jsonsmith = "jsonsmith.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
