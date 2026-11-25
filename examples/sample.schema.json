@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "TelemetryNode",
+  "type": "object",
+  "properties": {
+    "service": { "type": "string" },
+    "version": { "type": "integer", "minimum": 1 },
+    "online": { "type": "boolean" },
+    "contact": { "type": "string", "format": "email" }
+  },
+  "required": ["service", "version", "online", "contact"]
+}
