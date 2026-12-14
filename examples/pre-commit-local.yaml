@@ -1,0 +1,8 @@
+repos:
+  - repo: local
+    hooks:
+      - id: jsonsmith
+        name: JSONSmith
+        entry: pytest -q
+        language: system
+        pass_filenames: false
